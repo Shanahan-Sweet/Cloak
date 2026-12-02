@@ -267805,7 +267805,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1224635664}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Seams
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -268391,7 +268391,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1242973363}
   - component: {fileID: 1242973364}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pipe Scene Art_3 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -273518,7 +273518,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1320861124}
   - component: {fileID: 1320861125}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pipe Scene Art_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -279614,7 +279614,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1597319819
 Transform:
   m_ObjectHideFlags: 0
@@ -453152,7 +453152,7 @@ MonoBehaviour:
   priority: 0
   blendDistance: 0
   weight: 1
-  sharedProfile: {fileID: 11400000, guid: 66ce394bf4265de42a6d39bc434b3f6f, type: 2}
+  sharedProfile: {fileID: 11400000, guid: 0e31156b5cfc457419c23861205a5a32, type: 2}
 --- !u!1 &1972321545
 GameObject:
   m_ObjectHideFlags: 0
