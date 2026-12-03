@@ -12,14 +12,14 @@ TagManager:
   - Player
   - Water
   - UI
-  - WallDetection
-  - Wall
-  - ClimbableSurface
-  - KillCollider
-  - Background
-  - Lighting
-  - PlayerTrigger
-  - Detail
+  - Ground
+  - PlayerAttack
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
   - BgPostPro
   - Post Pro
   - 
@@ -71,3 +71,4 @@ TagManager:
     locked: 0
   m_RenderingLayers:
   - Default
+  m_MigratedRenderPipelines: []
