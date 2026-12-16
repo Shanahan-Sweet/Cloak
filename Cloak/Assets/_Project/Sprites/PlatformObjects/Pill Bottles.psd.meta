@@ -254,7 +254,7 @@ TextureImporter:
         width: 66
         height: 121
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -276,7 +276,7 @@ TextureImporter:
         width: 72
         height: 127
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -285,6 +285,72 @@ TextureImporter:
       bones: []
       spriteID: 8ba97abd60eb86740b462e32e7ffeb7a
       internalID: 194742144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big Bottle Cap
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1171
+        width: 222
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b3e13542e84ef440ab817a0584427d6
+      internalID: -1788021043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big Bottle Cap Mask
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 1171
+        width: 224
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6217dee5e20d64e4ab1cc503b239745d
+      internalID: -2073670375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big Bottle Cap Outline
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1166
+        width: 236
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87951451389446a4b847c0d119c36b41
+      internalID: 5912623922513150984
       vertices: []
       indices: 
       edges: []
@@ -304,12 +370,14 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       Big Bottle: -5514165635589760127
+      Big Bottle Cap: -1788021043
+      Big Bottle Cap Mask: -2073670375
+      Big Bottle Cap Outline: 5912623922513150984
       Big Bottle Mask: 976532675
       Big Bottle Outline: -785007408
       Pill 1: 952170607
       Pill 2: -2071999315
       Pill 3: 1378955533
-      Pill Bottles_1: 5912623922513150984
       Pill Bottles_2: 4820632143451811097
       Pill Bottles_3: 6423457231248158780
       Pill Mask: 8880652629405641790
