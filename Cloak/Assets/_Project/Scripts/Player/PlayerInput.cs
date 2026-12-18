@@ -46,7 +46,8 @@ public class PlayerInput : MonoBehaviour
     [SerializeField] ParticleSystem partFloorDust;
     [SerializeField] ParticleSystem partWallDust;
 
-
+    [Header("Attack")]
+    [SerializeField] PlayerDagger myDagger;
 
     //Components
     PlayerMovement moveScript;
@@ -89,7 +90,7 @@ public class PlayerInput : MonoBehaviour
     }
     public void AttackAction(InputAction.CallbackContext context)
     {
-        //StartAttack();
+        myDagger.SwingBlade();
     }
     void SetMoveAxis(Vector2 newAxis)
     {
