@@ -1,18 +1,22 @@
+using System;
 using UnityEngine;
 
 public class PlayerDagger : MonoBehaviour
 {
+    bool attacking = false;
+
     [SerializeField] Transform playerTransform, daggerSprite, attackDaggerPos;
     [SerializeField] PlayerInput pInput;
     float currentXDir;
     Vector2 targetPos, currentPos, posV;
 
 
-    Animator anim;
+    [SerializeField] Animator anim;
+    [SerializeField] ParticleSystem partSwing;
 
     void Awake()
     {
-        anim = GetComponent<Animator>();
+
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -23,12 +27,19 @@ public class PlayerDagger : MonoBehaviour
 
     public void SwingBlade()
     {
+        if (attacking) return;
+        attacking = true;
+
+
         anim.SetTrigger("Attack");
+        partSwing.Play();
     }
 
     public void EndAttack()
     {
+        attacking = false;
 
+        currentXDir = 0;
     }
 
 
@@ -42,7 +53,7 @@ public class PlayerDagger : MonoBehaviour
     {
         currentXDir = Mathf.MoveTowards(currentXDir, pInput.GetlastXDir, Time.deltaTime * 4);
 
-        targetPos = playerTransform.position + new Vector3(-.6f * currentXDir, .4f, 0);
+
 
 
         MoveToTargetPos();//move
@@ -50,7 +61,15 @@ public class PlayerDagger : MonoBehaviour
 
     void MoveToTargetPos()
     {
-        currentPos = Vector2.SmoothDamp(currentPos, targetPos, ref posV, .1f);
+        if (!attacking)
+        {
+            targetPos = playerTransform.position + new Vector3(-.6f * currentXDir, .4f, 0);
+        }
+        else
+        {
+            targetPos = attackDaggerPos.position;
+        }
+        currentPos = Vector2.SmoothDamp(currentPos, targetPos, ref posV, attacking ? .05f : .1f);
 
         daggerSprite.position = currentPos;
     }

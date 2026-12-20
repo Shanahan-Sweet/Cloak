@@ -1390,7 +1390,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6844308980139312520, guid: 5d1ee34b2b182af4193e5a88a3fecfda, type: 3}
       propertyPath: upRotationTorque
-      value: 40
+      value: 400
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
