@@ -153,6 +153,14 @@ public class PlayerMovement : MonoBehaviour
         inputScript.ApplyJumpForceToGround(-jumpDirection * 4);
     }
 
+
+    //Swing Attack
+    public void SwingAttack(Vector2 direction, int xDir)
+    {
+        rigidBody.AddTorque(xDir * -.25f, ForceMode2D.Impulse);
+        rigidBody.AddForce(new Vector2(direction.x * 1, 0), ForceMode2D.Impulse);//X force
+    }
+
     //Forces
     void ResetPlayerControl()
     {

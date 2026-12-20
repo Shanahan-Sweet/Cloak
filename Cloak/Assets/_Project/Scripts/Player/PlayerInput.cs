@@ -5,9 +5,10 @@ public class PlayerInput : MonoBehaviour
     [SerializeField] InputActionReference jumpAction, moveAction, attackAction;
 
     //variables
-    Vector2 rawMoveAxis, moveAxis;
-    float lastXDir;
+    Vector2 rawMoveAxis, moveAxis, lastMoveAxis = Vector2.right;
+    float lastXDir = 1;
     public Vector2 MoveAxis { get { return moveAxis; } }
+    public Vector2 LastMoveAxis { get { return lastMoveAxis; } }
     public float GetlastXDir { get { return lastXDir; } }
     bool isMoving;
     public bool IsMoving { get { return isMoving; } }
@@ -90,7 +91,7 @@ public class PlayerInput : MonoBehaviour
     }
     public void AttackAction(InputAction.CallbackContext context)
     {
-        myDagger.SwingBlade();
+        myDagger.SwingBlade(LastMoveAxis);
     }
     void SetMoveAxis(Vector2 newAxis)
     {
@@ -109,7 +110,8 @@ public class PlayerInput : MonoBehaviour
 
         if (moveAxis.magnitude > 1) moveAxis.Normalize();
 
-        //if (Mathf.Abs(rawMoveAxis.x) > .15f) lastDir = (int)Mathf.Sign(rawMoveAxis.x);//get last look direction
+        //if (Mathf.Abs(rawMoveAxis.x) > .15f)
+        lastMoveAxis = rawMoveAxis;//save last look direction
     }
     // Update is called once per frame
     void Update()
