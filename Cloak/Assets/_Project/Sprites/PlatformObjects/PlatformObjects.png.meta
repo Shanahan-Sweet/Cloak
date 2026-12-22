@@ -193,6 +193,72 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: PlatformObjects_3
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 827
+        width: 397
+        height: 600
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5926017a8d39d254cb8f945d41e2e9b6
+      internalID: 1437211873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlatformObjects_4
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 817
+        width: 418
+        height: 623
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfcfd4e79b5595b419352f766ad93084
+      internalID: -851908325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlatformObjects_5
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 823
+        width: 406
+        height: 611
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdaec94b5ed382042a3f61da72660b20
+      internalID: 969661303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape:
@@ -214,6 +280,9 @@ TextureImporter:
       PlatformObjects_0: -2026121886
       PlatformObjects_1: -1061706172
       PlatformObjects_2: -1468720714
+      PlatformObjects_3: 1437211873
+      PlatformObjects_4: -851908325
+      PlatformObjects_5: 969661303
       Square: 7482667652216324306
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
