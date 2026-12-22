@@ -77,6 +77,7 @@ Material:
     m_Colors:
     - White: {r: 1, g: 1, b: 1, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _OutlineColour: {r: 0.09787099, g: 0.030971883, b: 0.2264151, a: 1}
     - _OverlayColor: {r: 1, g: 0.8807938, b: 0, a: 1}
     - _OverlaySpeed: {r: -0.01, g: -0.02, b: 0, a: 0}
     - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
